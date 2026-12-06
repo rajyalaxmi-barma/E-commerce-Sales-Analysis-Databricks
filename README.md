@@ -74,13 +74,13 @@ See [docs/cleaning_rules.md](docs/cleaning_rules.md)
 ![Pipeline graph](screenshots/pipeline_graph.png)
 
 ### Dashboard: Executive Overview
-![Executive Overview](screenshots/dashboard_executive_overview.png)
+![Executive Overview](screenshots/Executive%20Overview.png)
 
 ### Dashboard: Product Analysis
-![Product Analysis](screenshots/dashboard_product_analysis.png)
+![Product Analysis](screenshots/Product%20Analysis.png)
 
 ### Dashboard: Payment Analysis
-![Payment Analysis](screenshots/dashboard_payment_analysis.png)
+![Payment Analysis](screenshots/Payment%20Analysis.png)
 
 ### Dashboard: Order Lifecycle
-![Order Lifecycle](screenshots/dashboard_order_lifecycle.png)
+![Order Lifecycle](screenshots/Order%20Lifecycle.png)
